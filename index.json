@@ -1,0 +1,48 @@
+{
+ "schema": "AUDIO_INDEX_V1",
+ "language": "English",
+ "edition": "berean",
+ "voice": "Kokoro v1.0 (Apache 2.0): af_heart 0.8, af_bella 0.2",
+ "words": "The Holy Bible, Berean Standard Bible, BSB, public domain, https://berean.bible/",
+ "fingerprints": "sha256: a whole book's one sound file; reads_sha256: a line a verse of the site, its reference, a blank and its words",
+ "books": [
+  {
+   "id": "ruth",
+   "title": "Ruth",
+   "of": 4,
+   "chapters": [
+    {
+     "n": 1,
+     "seconds": 196.16,
+     "reads_sha256": "ac3ec2625ef4b6d4eedd1de681831ab85b58ec47b8de57d917c51544f17d6915"
+    },
+    {
+     "n": 2,
+     "seconds": 234.27,
+     "reads_sha256": "9ca3640e99a0e029435da338fafdd59728657ad91cde51e7d70442be53c7e700"
+    },
+    {
+     "n": 3,
+     "seconds": 158.57,
+     "reads_sha256": "93f28c1a5b5a36a455b6ed1578d7250e35e209b7c0ea9177d7e0eb6202e4af7a"
+    },
+    {
+     "n": 4,
+     "seconds": 207.26,
+     "reads_sha256": "5eb18f63cbcd565b8808e3841631cf6e476f572d50a74678493db03de3e74796"
+    }
+   ],
+   "whole": {
+    "seconds": 796.251,
+    "bytes": 2298068,
+    "sha256": "2bac644eb6907ad1774e02e36dbac5aac059f977544f8a7e9c12d36e806be9d9",
+    "from": [
+     0.0,
+     196.155,
+     430.423,
+     588.988
+    ]
+   }
+  }
+ ]
+}
